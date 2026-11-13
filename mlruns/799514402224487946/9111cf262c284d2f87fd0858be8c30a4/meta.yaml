@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/9111cf262c284d2f87fd0858be8c30a4/artifacts
+end_time: 1794559581530
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 9111cf262c284d2f87fd0858be8c30a4
+run_name: feature selection - SBS
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559581401
+status: 3
+tags: []
+user_id: Moheeb

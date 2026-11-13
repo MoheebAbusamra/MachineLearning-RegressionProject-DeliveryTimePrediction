@@ -1,0 +1,7 @@
+                   CV RMSE  CV MAE  CV R2  Train RMSE  Gap (CV - Train)
+Model                                                                  
+Dummy                9.387   7.594 -0.000       9.386             0.001
+Linear Regression    5.965   4.756  0.596       5.953             0.011
+KNN                  5.427   4.224  0.666       4.435             0.992
+Decision Tree        5.490   4.174  0.658      -0.000             5.490
+Gradient Boosting    4.479   3.579  0.772       4.451             0.028

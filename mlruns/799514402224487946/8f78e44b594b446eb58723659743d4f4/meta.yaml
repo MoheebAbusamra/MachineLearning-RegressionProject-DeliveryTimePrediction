@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/8f78e44b594b446eb58723659743d4f4/artifacts
+end_time: 1794559923145
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 8f78e44b594b446eb58723659743d4f4
+run_name: tuning - KNN
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559922798
+status: 3
+tags: []
+user_id: Moheeb

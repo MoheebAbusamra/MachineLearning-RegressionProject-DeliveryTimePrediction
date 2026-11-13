@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/11963d29b03f4598ace72d4caef31235/artifacts
+end_time: 1794559586125
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 11963d29b03f4598ace72d4caef31235
+run_name: feature selection - decision
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559586089
+status: 3
+tags: []
+user_id: Moheeb

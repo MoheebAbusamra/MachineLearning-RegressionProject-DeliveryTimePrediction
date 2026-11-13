@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/b9a3b9a1f9b14627a2978f525e35e80d/artifacts
+end_time: 1794559922945
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: b9a3b9a1f9b14627a2978f525e35e80d
+run_name: KNN trial
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559922917
+status: 3
+tags: []
+user_id: Moheeb

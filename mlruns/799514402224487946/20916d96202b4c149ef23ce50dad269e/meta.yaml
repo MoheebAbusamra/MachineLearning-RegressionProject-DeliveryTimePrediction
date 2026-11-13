@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/20916d96202b4c149ef23ce50dad269e/artifacts
+end_time: 1794559549591
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 20916d96202b4c149ef23ce50dad269e
+run_name: eda - figures
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559547851
+status: 3
+tags: []
+user_id: Moheeb

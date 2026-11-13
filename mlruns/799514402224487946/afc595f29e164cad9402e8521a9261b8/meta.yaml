@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/afc595f29e164cad9402e8521a9261b8/artifacts
+end_time: 1794560828856
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: afc595f29e164cad9402e8521a9261b8
+run_name: learning curves
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794560828560
+status: 3
+tags: []
+user_id: Moheeb

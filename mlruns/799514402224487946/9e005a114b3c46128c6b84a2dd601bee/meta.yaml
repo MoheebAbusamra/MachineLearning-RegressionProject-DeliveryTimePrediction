@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/9e005a114b3c46128c6b84a2dd601bee/artifacts
+end_time: 1794559957740
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 9e005a114b3c46128c6b84a2dd601bee
+run_name: Decision Tree trial
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559957711
+status: 3
+tags: []
+user_id: Moheeb

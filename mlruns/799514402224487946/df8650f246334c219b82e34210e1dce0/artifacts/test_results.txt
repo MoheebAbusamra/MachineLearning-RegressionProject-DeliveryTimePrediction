@@ -1,0 +1,7 @@
+                   Test RMSE  Test MAE  Test R2  CV RMSE
+Model                                                   
+Dummy                  9.374     7.595   -0.000    9.387
+Linear Regression      6.051     4.829    0.583    5.965
+KNN                    5.153     4.031    0.698    5.170
+Decision Tree          4.083     3.214    0.810    4.080
+Gradient Boosting      3.864     3.065    0.830    3.866

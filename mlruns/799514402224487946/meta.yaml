@@ -1,0 +1,9 @@
+artifact_location: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946
+creation_time: 1794559542595
+effective_trace_archival_retention: null
+experiment_id: '799514402224487946'
+last_update_time: 1794559542595
+lifecycle_stage: active
+name: FoodDelivery_regression
+trace_location: null
+workspace: default

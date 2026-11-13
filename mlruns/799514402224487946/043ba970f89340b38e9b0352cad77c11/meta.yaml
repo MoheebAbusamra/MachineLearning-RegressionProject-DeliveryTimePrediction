@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/043ba970f89340b38e9b0352cad77c11/artifacts
+end_time: 1794560651367
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 043ba970f89340b38e9b0352cad77c11
+run_name: tuning - grid results
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794560650874
+status: 3
+tags: []
+user_id: Moheeb

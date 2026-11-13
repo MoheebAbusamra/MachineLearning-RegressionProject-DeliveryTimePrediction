@@ -1,0 +1,10 @@
+artifact_location: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/models/m-be1e318952ef4af3b68c20887c236f78/artifacts
+creation_timestamp: 1794560654077
+experiment_id: '799514402224487946'
+last_updated_timestamp: 1794560659217
+model_id: m-be1e318952ef4af3b68c20887c236f78
+model_type: null
+name: model
+source_run_id: df8650f246334c219b82e34210e1dce0
+status: 2
+status_message: null

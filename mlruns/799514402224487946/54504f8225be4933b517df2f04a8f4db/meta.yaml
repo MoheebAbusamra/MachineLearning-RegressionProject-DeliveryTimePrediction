@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/54504f8225be4933b517df2f04a8f4db/artifacts
+end_time: 1794559857701
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 54504f8225be4933b517df2f04a8f4db
+run_name: tuning - validation curves
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559857390
+status: 3
+tags: []
+user_id: Moheeb

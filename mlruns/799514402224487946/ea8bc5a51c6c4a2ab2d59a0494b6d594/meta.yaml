@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/ea8bc5a51c6c4a2ab2d59a0494b6d594/artifacts
+end_time: 1794559866941
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: ea8bc5a51c6c4a2ab2d59a0494b6d594
+run_name: Linear Regression trial
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559866886
+status: 3
+tags: []
+user_id: Moheeb

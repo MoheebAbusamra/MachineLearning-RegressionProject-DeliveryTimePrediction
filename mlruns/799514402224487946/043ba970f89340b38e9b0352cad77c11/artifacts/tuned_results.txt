@@ -1,0 +1,6 @@
+                                                                Best parameters  CV RMSE  CV MAE  CV R2  Train RMSE  Gap (CV - Train)  Baseline CV RMSE  Improvement
+Model                                                                                                                                                               
+Linear Regression                                                  {'alpha': 1}    5.965   4.756  0.596       5.953             0.011             5.965        0.000
+KNN                                  {'n_neighbors': 15, 'weights': 'distance'}    5.170   4.051  0.696       0.000             5.170             5.427        0.256
+Decision Tree                         {'max_depth': 12, 'min_samples_leaf': 30}    4.080   3.227  0.811       3.874             0.206             5.490        1.409
+Gradient Boosting  {'learning_rate': 0.05, 'max_depth': 8, 'n_estimators': 150}    3.866   3.087  0.830       3.313             0.553             4.479        0.613

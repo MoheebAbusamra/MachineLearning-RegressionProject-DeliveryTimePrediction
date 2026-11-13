@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/5c270afac3f94046bfb93469e074584c/artifacts
+end_time: 1794559589534
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 5c270afac3f94046bfb93469e074584c
+run_name: baseline - Linear Regression
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794559589503
+status: 3
+tags: []
+user_id: Moheeb

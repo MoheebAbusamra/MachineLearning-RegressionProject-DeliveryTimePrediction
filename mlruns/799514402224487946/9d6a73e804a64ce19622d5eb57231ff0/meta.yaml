@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/Moheeb/Desktop/ML-Regression-Project/mlruns/799514402224487946/9d6a73e804a64ce19622d5eb57231ff0/artifacts
+end_time: 1794560649802
+entry_point_name: ''
+experiment_id: '799514402224487946'
+lifecycle_stage: active
+run_id: 9d6a73e804a64ce19622d5eb57231ff0
+run_name: Gradient Boosting trial
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794560649773
+status: 3
+tags: []
+user_id: Moheeb

@@ -1,0 +1,5 @@
+         Feature set  Features  CV RMSE  RMSE std across folds
+        All features        17    5.965                  0.021
+              Filter        15    5.965                  0.021
+           SFS / SBS        13    5.962                  0.020
+Selected (consensus)        15    5.965                  0.021
